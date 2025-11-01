@@ -1,0 +1,118 @@
+[
+  {
+    "personal details": {
+      "name": "Vivek Sharma",
+      "email": "viveksharma5970@gmail.com",
+      "mobile": "07498937871",
+      "dob": "1212-12-12",
+      "gender": "male"
+    },
+    "address": {
+      "currentStreet": "Vivekanand colony, jawahar nagar, petrol pump, thana",
+      "currentCity": "Bhandara",
+      "currentState": "Maharashtra",
+      "currentZip": "441906",
+      "currentCountry": "India"
+    },
+    "educational details": {
+      "qualification": "12th",
+      "field": "cse",
+      "institute": "lpu",
+      "university": "lpu",
+      "passingYear": "2025",
+      "marks": "10"
+    }
+  },
+  {
+    "personal details": {
+      "name": "Vivek Sharma",
+      "email": "viveksharma5970@gmail.com",
+      "mobile": "07498937871",
+      "dob": "1212-12-12",
+      "gender": "male"
+    },
+    "address": {
+      "currentStreet": "Vivekanand colony, jawahar nagar, petrol pump, thana",
+      "currentCity": "Bhandara",
+      "currentState": "Maharashtra",
+      "currentZip": "441906",
+      "currentCountry": "India"
+    },
+    "educational details": {
+      "qualification": "12th",
+      "field": "cse",
+      "institute": "lpu",
+      "university": "lpu",
+      "passingYear": "2025",
+      "marks": "10"
+    }
+  },
+  {
+    "educational details": {
+      "qualification": "12th",
+      "field": "cse",
+      "institute": "lpu",
+      "university": "lpu",
+      "passingYear": "2025",
+      "marks": "10"
+    }
+  },
+  {
+    "educational details": {
+      "qualification": "12th",
+      "field": "cse",
+      "institute": "lpu",
+      "university": "lpu",
+      "passingYear": "2025",
+      "marks": "10"
+    }
+  },
+  {
+    "personal details": {
+      "name": "Vivek Sharma",
+      "email": "viveksharma5970@gmail.com",
+      "mobile": "07498937871",
+      "dob": "2025-08-06",
+      "gender": "male"
+    },
+    "address": {
+      "currentStreet": "Vivekanand colony, jawahar nagar, petrol pump, thana",
+      "currentCity": "Bhandara",
+      "currentState": "Maharashtra",
+      "currentZip": "441906",
+      "currentCountry": "India"
+    },
+    "educational details": {
+      "qualification": "12th",
+      "field": "cse",
+      "institute": "lpu",
+      "university": "lpu",
+      "passingYear": "2026",
+      "marks": "10"
+    }
+  },
+  {
+    "personal details": {
+      "name": "Vivek Sharma",
+      "email": "viveksharma5970@gmail.com",
+      "mobile": "07498937871",
+      "dob": "2025-08-06",
+      "gender": "male"
+    },
+    "address": {
+      "currentStreet": "Vivekanand colony, jawahar nagar, petrol pump, thana",
+      "currentCity": "Bhandara",
+      "currentState": "Maharashtra",
+      "currentZip": "441906",
+      "currentCountry": "India"
+    },
+    "educational details": {
+      "qualification": "12th",
+      "field": "cse",
+      "institute": "lpu",
+      "university": "lpu",
+      "passingYear": "2026",
+      "marks": "10"
+    }
+  }
+]
